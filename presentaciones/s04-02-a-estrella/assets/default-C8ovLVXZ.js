@@ -1,0 +1,1 @@
+import{W as e,q as t,w as n}from"./modules/shiki-R2JHiHZH.js";import{ct as r}from"./index-CZyEvdp7.js";var i={class:`slidev-layout default`},a={__name:`default`,setup(a){let{$slidev:o,$nav:s,$clicksContext:c,$clicks:l,$page:u,$renderContext:d,$frontmatter:f}=r();return(r,a)=>(e(),n(`div`,i,[t(r.$slots,`default`)]))}};export{a as t};
